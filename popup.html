@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="pl">
+<meta charset="utf-8">
+<title>Speed Lens</title>
+<link rel="stylesheet" href="style.css">
+<header><img src="32.png" alt="">Speed Lens <small>PageSpeed Insights</small></header>
+<p id="url"></p>
+<nav><button id="mobile" aria-pressed="true">Telefon</button><button id="desktop" aria-pressed="false">Komputer</button></nav>
+<section id="results" hidden>
+<div id="scores"></div>
+<div id="metrics"></div>
+</section>
+<p role="status" id="status">Wyślesz widoczny adres wraz z parametrami do Google. Używaj tylko publicznych linków.</p>
+<button id="run" disabled>Sprawdź stronę</button>
+<footer><details><summary>Klucz API</summary>
+<form><input aria-label="Klucz API" type="password" placeholder="Opcjonalny klucz Google" autocomplete="off"><button>Zapisz</button></form>
+<span id="saved">Zostaw puste pole i zapisz, aby usunąć klucz.</span>
+</details><a id="open" target="_blank" rel="noopener noreferrer" hidden>Otwórz w PageSpeed ↗</a></footer>
+<script src="popup.js"></script>
+</html>
